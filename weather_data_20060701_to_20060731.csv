@@ -1,0 +1,8 @@
+key,class,expire_time_gmt,obs_id,obs_name,valid_time_gmt,day_ind,temp,wx_icon,icon_extd,wx_phrase,pressure_tend,pressure_desc,dewPt,heat_index,rh,pressure,vis,wc,wdir,wdir_cardinal,gust,wspd,max_temp,min_temp,precip_total,precip_hrly,snow_hrly,uv_desc,feels_like,uv_index,qualifier,qualifier_svrty,blunt_phrase,terse_phrase,clds,water_temp,primary_wave_period,primary_wave_height,primary_swell_period,primary_swell_height,primary_swell_direction,secondary_swell_period,secondary_swell_height,secondary_swell_direction
+VTCC,observation,2006-07-18 10:00:00,VTCC,Chiang Mai,2006-07-18 08:00:00,D,27,28,2800,Mostly Cloudy,,,24,30,84,966.2,9,27,270,W,,6,,,,,,,30,-371,,,,,BKN,,,,,,,,,
+VTCC,observation,2006-07-30 05:30:00,VTCC,Chiang Mai,2006-07-30 03:30:00,D,,30,3000,Partly Cloudy,,,,,,,9,,230,SW,,13,,,,,,,,-297,,,,,SCT,,,,,,,,,
+VTCC,observation,2006-08-02 10:30:00,VTCC,Chiang Mai,2006-08-02 08:30:00,D,34,34,3400,Fair,,,22,38,49,968.13,9,34,230,SW,,6,,,,,,,38,-93,,,,,FEW,,,,,,,,,
+VTCC,observation,2006-08-02 11:00:00,VTCC,Chiang Mai,2006-08-02 09:00:00,D,34,34,3400,Fair,,,22,38,49,968.13,9,34,310,NW,,6,,,,,,,38,-67,,,,,FEW,,,,,,,,,
+VTCC,observation,2006-08-02 11:30:00,VTCC,Chiang Mai,2006-08-02 09:30:00,D,37,34,3400,Fair,,,24,44,47,968.13,9,37,310,NW,,6,,,,,,,44,-45,,,,,FEW,,,,,,,,,
+VTCC,observation,2006-08-02 12:00:00,VTCC,Chiang Mai,2006-08-02 10:00:00,D,35,34,3400,Fair,,,23,40,49,967.16,9,35,300,WNW,,6,,,,,,,40,-26,,,,,FEW,,,,,,,,,
+VTCC,observation,2006-08-02 12:30:00,VTCC,Chiang Mai,2006-08-02 10:30:00,D,36,34,3400,Fair,,,24,43,50,967.16,9,36,,CALM,,,,,,,,,43,-13,,,,,FEW,,,,,,,,,
