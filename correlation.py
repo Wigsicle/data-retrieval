@@ -144,7 +144,6 @@ def plot_correlations(correlations, title, fire_var='brightness'):
     correlation_df.to_csv(file_path, index=False)
 
     plt.figure(figsize=(12, 8))
-    sns.barplot(x='Weather Variable', y=f'{fire_var} Correlation', data=correlation_df, palette='coolwarm')
     plt.xticks(rotation=90)
     plt.title(title, fontsize=16)
     plt.xlabel('Weather Variables', fontsize=12)
